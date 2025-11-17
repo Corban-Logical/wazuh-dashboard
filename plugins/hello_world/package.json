@@ -1,10 +1,12 @@
 {
-  "name": "helloWorld",
-  "version": "0.0.0",
-  "private": true,
-  "scripts": {
-    "build": "yarn plugin-helpers build",
-    "plugin-helpers": "../../scripts/use_node ../../scripts/plugin_helpers",
-    "osd": "../../scripts/use_node ../../scripts/osd"
-  }
+  "name": "hello_world",
+  "version": "1.0.0",
+  "description": "A simple Hello World plugin for Kibana",
+  "main": "index.js",
+  "keywords": [
+    "kibana",
+    "plugin"
+  ],
+  "author": "",
+  "license": "Apache-2.0"
 }
